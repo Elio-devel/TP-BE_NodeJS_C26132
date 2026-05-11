@@ -35,7 +35,7 @@ Nota: Es necesario usar el separador -- para que npm pase correctamente los núm
 
 Para ver los primeros 5 productos:
 
-npm run start GET products 5
+`npm run start GET products 5`
 
 ***Para ver los últimos 5 productos:**
     `npm run start -- GET products -5`
@@ -62,4 +62,4 @@ Manejo de Asincronía: Uso de async/await y fetch para una comunicación fluida 
 
 Lógica de Segmentación: Implementación de .slice() para permitir al usuario filtrar los resultados desde los argumentos.
 
-Desarrollado por Elio Cavalieri para la preentrega de Back End Node JS - Comisión: 26132.
+***Desarrollado por Elio Cavalieri para la preentrega de Back End Node JS - Comisión: 26132.***
